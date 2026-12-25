@@ -1,0 +1,14 @@
+name: pcell
+channels:
+  - pytorch
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pytorch=2.14.1
+  - cpuonly
+  - numpy=2.4.6
+  - scipy=1.17.1
+  - scikit-learn=1.9.1
+  - pandas=3.1.1
+  - matplotlib=3.11.2
+  - pytest=9.2.0

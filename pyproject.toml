@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pcell"
+version = "2.1.0"
+description = "Minimal action-conditioned energy-based predictive model on an aliased ring with one scalar light reading (arXiv:2612.30235)"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Selçuk Yazar", email = "selcukyazar@klu.edu.tr" }]
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "pandas", "torch", "scikit-learn", "matplotlib"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Paper = "https://arxiv.org/abs/2612.30235"
+
+[tool.setuptools]
+packages = ["pcell"]

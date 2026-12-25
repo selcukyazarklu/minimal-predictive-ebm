@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Code and data for: A Minimal Action-Conditioned Energy-Based Predictive Model Learns a Filtering-Sufficient Latent State from a Single Scalar Observation"
+type: software
+version: 2.1.0
+license: MIT
+authors:
+  - family-names: Yazar
+    given-names: Selçuk
+    email: selcukyazar@klu.edu.tr
+    affiliation: "Department of Software Engineering, Faculty of Engineering, Kırklareli University"
+preferred-citation:
+  type: article
+  title: "A Minimal Action-Conditioned Energy-Based Predictive Model Learns a Filtering-Sufficient Latent State from a Single Scalar Observation"
+  authors:
+    - family-names: Yazar
+      given-names: Selçuk
+  year: 2026
+  journal: "arXiv preprint arXiv:2612.30235"
+  url: "https://arxiv.org/abs/2612.30235"
